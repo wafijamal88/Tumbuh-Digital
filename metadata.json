@@ -1,0 +1,6 @@
+{
+  "name": "Tumbuh Digital",
+  "description": "Agensi pemasaran digital profesional khas untuk Facebook Ads, Instagram Ads dan Google Ads di Malaysia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
